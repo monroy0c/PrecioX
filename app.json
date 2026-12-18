@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "PrecioX",
+    "slug": "preciox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "preciox",
+    "android": {
+      "package": "com.preciox.app",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "ios": {
+      "bundleIdentifier": "com.preciox.app",
+      "buildNumber": "1"
+    },
+    "plugins": [
+      "@react-native-async-storage/async-storage"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
